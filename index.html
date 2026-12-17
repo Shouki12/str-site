@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SF6 キャラ対策ノート</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="dist/main.js"></script>
+</head>
+
+<body>
+  <!-- 横長の画像を images/header.jpg に配置してください。 -->
+  <header class="site-header">
+    <img class="header-image" src="images/XFU0aPBvtm3W2od1ZvhByAOv.png" alt="ストリートファイター6のヘッダー画像">
+    <div class="header-overlay"></div>
+    <div class="header-inner">
+      <p class="header-label">STREET FIGHTER 6 / MATCHUP NOTE</p>
+      <p class="brand">スト6 キャラ対策</p>
+    </div>
+  </header>
+  <main>
+    <!-- 一覧は詳細表示中も残すため、入力値が保持されます。 -->
+    <section id="list-view" aria-labelledby="list-title">
+      <div class="intro">
+        <p class="eyebrow">STREET FIGHTER 6 <span> / </span> CHARACTER GUIDE</p>
+        <h1 id="list-title">キャラ対策<span>ノート</span><span class="title-dot">.</span></h1>
+        <p class="lead">相手を知って、次の一戦へ。<br>キャラクターを選んで、対策をチェックしよう。</p>
+      </div>
+      <div class="controls">
+        <div class="search-group">
+          <label for="search">キャラクターを探す <small>SEARCH</small></label>
+          <div class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="text"
+              placeholder="名前を入力（例：りゅう、Ryu）" autocomplete="off"></div>
+        </div>
+        <fieldset class="sort-group">
+          <legend>並び替え <small>SORT BY</small></legend>
+          <label><input type="radio" name="sort" value="kana" checked> あいうえお順</label>
+          <label><input type="radio" name="sort" value="english"> アルファベット順</label>
+        </fieldset>
+      </div>
+      <div class="section-heading">
+        <h2>CHARACTERS <span>/ キャラクター一覧</span></h2>
+        <p id="count" aria-live="polite"></p>
+      </div>
+      <div id="character-list" class="character-grid"></div>
+      <p id="empty-message" class="empty" hidden>該当するキャラがいません</p>
+    </section>
+    <section id="detail-view" hidden aria-labelledby="detail-title"></section>
+  </main>
+  <footer>
+    <div><strong>SF6 <span>/</span> MATCHUP NOTE</strong>
+      <p>YOUR PERSONAL MATCHUP LIBRARY.</p>
+    </div><small>ファンが作る、学習用のキャラ対策ノート</small>
+  </footer>
+</body>
+
+</html>
